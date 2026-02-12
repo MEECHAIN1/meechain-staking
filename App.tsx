@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import { LayoutDashboard, Coins, History, Settings, TrendingUp, Wallet, ArrowUpRight, Globe, Award, Star, Shield, Check, ShoppingCart, Clock, AlertTriangle, FastForward, Copy, LogOut, Grid, DollarSign, BarChart3 } from 'lucide-react';
 import DashboardCard from './components/DashboardCard';
